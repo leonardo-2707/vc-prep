@@ -1,5 +1,107 @@
 [
  {
+  "id": "7441c59b5063",
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-11-28T20:45+00:00",
+  "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-11-29T13:18+00:00"
+ },
+ {
+  "id": "da0dc6110f11",
+  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-11-28T17:46+00:00",
+  "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-11-29T13:18+00:00"
+ },
+ {
+  "id": "3973f080fe72",
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-11-28T14:00+00:00",
+  "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-11-29T13:18+00:00"
+ },
+ {
+  "id": "2ec36f6c3d1e",
+  "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+  "title": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-11-27T12:37+00:00",
+  "excerpt": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round to accelerate growth in Switzerland, advance the development of its AI agents, and expand internationally over the course of next…",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€9.5M",
+   "musd": 10.43,
+   "stage": "Seed",
+   "company": "Zurich-based nextesy"
+  },
+  "score": 9,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-11-29T13:18+00:00"
+ },
+ {
   "id": "60bf9bc30e12",
   "url": "https://sifted.eu/articles/welcome-to-venture-feudalism/",
   "title": "Welcome to venture feudalism",
@@ -36,6 +138,101 @@
   "score": 5,
   "angles": [],
   "first_seen": "2026-11-27T13:48+00:00"
+ },
+ {
+  "id": "e242926e2955",
+  "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+  "title": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-11-27T10:18+00:00",
+  "excerpt": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the…",
+  "tags": [
+   "ai",
+   "deep-tech",
+   "europa"
+  ],
+  "topics": [
+   "physical-ai",
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€10.2M",
+   "musd": 11.22,
+   "stage": "Seed",
+   "company": "Korben"
+  },
+  "score": 13,
+  "angles": [
+   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-11-29T13:18+00:00"
+ },
+ {
+  "id": "0830b013cf17",
+  "url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+  "title": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-11-27T08:31+00:00",
+  "excerpt": "SPCTR, a Dutch MedTech startup developing AI-driven optical technology that enables surgeons to assess the margins of removed tissue during cancer surgery, has secured €2.8 million in funding. The funding comes from the VGZ Voorop in Zorg fund, Future Tech…",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€2.8M",
+   "musd": 3.08,
+   "stage": null,
+   "company": "SPCTR"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-11-29T13:18+00:00"
+ },
+ {
+  "id": "c7299a002b69",
+  "url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+  "title": "Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-11-27T07:24+00:00",
+  "excerpt": "Lampsy Health, a Lisbon-based HealthTech startup that has built a bedside lamp to monitor epileptic seizures during sleep, has raised €1.1 million. The round was led by Fundação Ageas and Portugal Ventures, with participation from Angels Way, Phira Ventures…",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€1.1M",
+   "musd": 1.21,
+   "stage": null,
+   "company": "Lampsy Health"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-11-29T13:18+00:00"
  },
  {
   "id": "35804d990e7b",
@@ -149,6 +346,26 @@
    "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
   ],
   "first_seen": "2026-11-27T13:48+00:00"
+ },
+ {
+  "id": "661bf080b937",
+  "url": "https://www.eu-startups.com/2026/11/hungary-joins-europe-startup-nations-alliance-strengthening-european-startup-co-operation/",
+  "title": "Hungary joins Europe Startup Nations Alliance, strengthening European startup co-operation",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-11-26T15:19+00:00",
+  "excerpt": "Europe Startup Nations Alliance (ESNA) and has officially welcomed Hungary as its 29th signatory country at an official signing in Budapest, reinforcing the shared commitment to fostering innovation, entrepreneurship and startup-friendly policies across…",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 4,
+  "angles": [],
+  "first_seen": "2026-11-29T13:18+00:00"
  },
  {
   "id": "e153b8757d5b",
@@ -14961,211 +15178,6 @@
   "score": 8,
   "angles": [
    "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "8a93bec2dc7c",
-  "url": "https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/",
-  "title": "Frontier AI labs say their models refuted the Exponential Time Hypothesis. What does that mean?",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-10-27T17:08+00:00",
-  "excerpt": "TechCrunch spoke to the MIT computer scientist charged with explaining OpenAI's latest mind-bending discovery.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "39b135a96d19",
-  "url": "https://sifted.eu/articles/are-vcs-as-dangerous-as-nik-storonsky-thinks-they-are/",
-  "title": "Are VCs as ‘dangerous’ as Nik Storonsky thinks they are?",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-10-27T16:00+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "589e720f9b32",
-  "url": "https://www.eu-startups.com/2026/10/londons-querio-launches-with-e4-48-million-to-help-companies-and-their-data-teams-tackle-conflicting-answers-across-ai-tools/",
-  "title": "London’s Querio launches with €4.48 million to help companies tackle conflicting answers across AI tools",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-10-27T16:00+00:00",
-  "excerpt": "Querio, a London-based analytics platform for data teams and their AI agents, has launched today with €4.48 million ($5 million) in total funding. Its investors include BMW i Ventures, which led the company’s Seed financing, alongside LAUNCH, the fund run by…",
-  "tags": [
-   "ai",
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€4.5M",
-   "musd": 4.93,
-   "stage": "Seed",
-   "company": null
-  },
-  "score": 8,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "f5776dd2e2f3",
-  "url": "https://www.eu-startups.com/2026/10/impress-bags-e40-million-eib-financing-to-expand-its-digital-orthodontics-network-across-europe/",
-  "title": "Impress bags €40 million EIB financing to expand its digital orthodontics network across Europe",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-10-27T15:29+00:00",
-  "excerpt": "Impress, a Spanish digital orthodontics network, has signed a €40 million venture debt loan with the European Investment Bank (EIB) to scale up investments in its AI platform across its network of more than 110 clinics worldwide. The loan will also accelerate…",
-  "tags": [
-   "ai",
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€40M",
-   "musd": 44.0,
-   "stage": null,
-   "company": "Impress"
-  },
-  "score": 9,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "c526fd0ea990",
-  "url": "https://www.eu-startups.com/2026/10/french-vc-aquiti-just-closed-their-e60-million-fund-for-founders-outside-of-traditional-venture-hubs/",
-  "title": "French VC Aquiti closes €60 million fund for founders outside of traditional venture hubs",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-10-27T15:07+00:00",
-  "excerpt": "French VC Aquiti announces the final close of their AVA1 fund at nearly €60 million in order to back founders building across the Greater Southwest of France from pre-Seed onwards. Through its AVA1 fund, Aquiti invests at pre-Seed and Seed, with initial…",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "fondi"
-  ],
-  "round": {
-   "amount": "€60M",
-   "musd": 66.0,
-   "stage": "Pre-seed",
-   "company": null
-  },
-  "score": 9,
-  "angles": [
-   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "bb124f9e261c",
-  "url": "https://techcrunch.com/2026/10/27/meta-ai-director-rohit-patel-leaves-to-take-on-microsoft-office-and-google-workspace/",
-  "title": "Meta AI director Rohit Patel leaves to take on Microsoft Office and Google Workspace",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-10-27T14:59+00:00",
-  "excerpt": "Rohit Patel is departing Meta after eight years working on AI evaluations and reinforcement learning, TechCrunch has exclusively learned. His startup, Ndoc, aims to take on Microsoft Office Suite.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "042781ef42dd",
-  "url": "https://techcrunch.com/2026/10/27/ford-fathom-will-be-the-cheapest-american-ev-capable-of-powering-a-house/",
-  "title": "Ford Fathom will be the cheapest American EV capable of powering a house",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-10-27T14:51+00:00",
-  "excerpt": "Ford is rolling out two new chargers capable of powering a home or the grid — so-called V2X capability.",
-  "tags": [
-   "climate",
-   "usa"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
-  ],
-  "first_seen": "2026-10-28T04:51+00:00"
- },
- {
-  "id": "2a73e713621b",
-  "url": "https://techcrunch.com/2026/10/27/apple-unveils-new-14-inch-macbook-pro-with-m6-chip/",
-  "title": "Apple unveils new 14-inch MacBook Pro with M6 chip",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-10-27T14:25+00:00",
-  "excerpt": "The new MacBook Pro comes with 24 hours of battery life, and now features support for Wi-Fi 7 and Bluetooth 6 connectivity.",
-  "tags": [
-   "deep-tech",
-   "climate"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
   ],
   "first_seen": "2026-10-28T04:51+00:00"
  }
