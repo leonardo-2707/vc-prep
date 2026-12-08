@@ -1,5 +1,396 @@
 [
  {
+  "id": "c2bbf368ec9d",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-08T15:01+00:00",
+  "excerpt": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+  "tags": [
+   "ai",
+   "usa"
+  ],
+  "topics": [
+   "ai-race",
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "1f2b6fadfa69",
+  "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+  "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+  "source": "Crunchbase News",
+  "source_id": "crunchbase",
+  "recommended": false,
+  "date": "2026-12-08T15:00+00:00",
+  "excerpt": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut…",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$6.5M",
+   "musd": 6.5,
+   "stage": null,
+   "company": null
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "6ef683c0e465",
+  "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+  "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-08T14:00+00:00",
+  "excerpt": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$6M",
+   "musd": 6.0,
+   "stage": null,
+   "company": "Bites"
+  },
+  "score": 7,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "54835bbe9b73",
+  "url": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
+  "title": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
+  "source": "Crunchbase News",
+  "source_id": "crunchbase",
+  "recommended": false,
+  "date": "2026-12-08T12:00+00:00",
+  "excerpt": "Industry sources who spoke with Crunchbase News expect startup acquisitions to pick up in 2027 as more companies opt to buy AI technology, while Crunchbase predictive intelligence points to generative AI and agentic AI startups as the likeliest targets.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 2,
+  "angles": [],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "0d0d957bf34b",
+  "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-08T11:00+00:00",
+  "excerpt": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how…",
+  "tags": [
+   "ai",
+   "deep-tech"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "5f8c591cf3ee",
+  "url": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
+  "title": "Move over lithium-ion. Thermal batteries are heating up.",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-08T11:00+00:00",
+  "excerpt": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
+  "tags": [
+   "climate"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "5002c4f0f75d",
+  "url": "https://sifted.eu/articles/fintechs-new-fundraising-fear/",
+  "title": "‘The risk is whether the company reaches the next round at all’: Fintech’s new fundraising fear",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-08T11:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "fintech"
+  ],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "fondi"
+  ],
+  "round": {
+   "amount": null,
+   "musd": null,
+   "stage": null,
+   "company": null
+  },
+  "score": 8,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "9e0ee9ef47a9",
+  "url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
+  "title": "The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-08T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "efa09eb4f9bb",
+  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-07T21:23+00:00",
+  "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+  "tags": [
+   "ai",
+   "policy"
+  ],
+  "topics": [
+   "ai-race",
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "4759b6d8f7a5",
+  "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+  "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-07T19:56+00:00",
+  "excerpt": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+  "tags": [
+   "deep-tech"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "99e35b6d881b",
+  "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+  "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-07T18:39+00:00",
+  "excerpt": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+  "tags": [
+   "deep-tech",
+   "usa"
+  ],
+  "topics": [
+   "nvidia-vc",
+   "physical-ai"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "485437bdd2ff",
+  "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+  "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-07T18:37+00:00",
+  "excerpt": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+  "tags": [
+   "ai",
+   "usa"
+  ],
+  "topics": [
+   "ai-race",
+   "nvidia-vc",
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$10B",
+   "musd": 10000.0,
+   "stage": null,
+   "company": "Bezos’ Blue Origin"
+  },
+  "score": 15,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "cc64bfe711e0",
+  "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+  "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-07T16:55+00:00",
+  "excerpt": "",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$100M",
+   "musd": 100.0,
+   "stage": "Series B",
+   "company": "Viktor"
+  },
+  "score": 11,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "547baa591c45",
+  "url": "https://sifted.eu/articles/revolut-money-laundering-report-denies/",
+  "title": "Revolut denies pushing out staff for raising money laundering concerns",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-07T16:17+00:00",
+  "excerpt": "",
+  "tags": [],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 3,
+  "angles": [],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
+  "id": "dde32f4c696f",
+  "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-07T15:47+00:00",
+  "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-08T15:27+00:00"
+ },
+ {
   "id": "e5f514c50164",
   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
   "title": "The New York Times is acquiring Letterboxd for $330M",
@@ -14717,421 +15108,5 @@
    "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
   ],
   "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "a4abd1e2a1c1",
-  "url": "https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/",
-  "title": "Anthropic is still grappling with the economics of compute",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-03T17:07+00:00",
-  "excerpt": "At a moment when Anthropic's compute margins should be getting better, they’re getting worse.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "13775dae291d",
-  "url": "https://techcrunch.com/2026/11/03/rivian-spinout-also-owns-up-to-mistakes-in-delayed-e-bike-launch/",
-  "title": "Rivian spinout Also was working on an e-moto project in Kenya — until it walked away",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-03T16:49+00:00",
-  "excerpt": "Also co-founder and president Chris Yu told TechCrunch that he wanted to prioritize autonomous vehicles.",
-  "tags": [],
-  "topics": [
-   "physical-ai"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "f29893d9c832",
-  "url": "https://www.eu-startups.com/2026/11/london-based-tallia-raises-e4-million-to-bring-ai-powered-research-and-review-to-tax-firms/",
-  "title": "Tallia raises €4 million to bring AI-powered research and review to tax firms",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-03T16:10+00:00",
-  "excerpt": "London-based AI startup Tallia, formerly known as Revax, has secured €4 million ($4.5 million) in Seed funding to expand its AI-powered research and drafting platform for tax and accountancy professionals. The round was co-led by Outward VC and the Institute…",
-  "tags": [
-   "ai",
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€4M",
-   "musd": 4.4,
-   "stage": "Seed",
-   "company": "Tallia"
-  },
-  "score": 8,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "93c0ccd9181e",
-  "url": "https://www.eu-startups.com/2026/11/10-european-bootstrapped-startups-who-are-crushing-it-in-2026/",
-  "title": "10 European bootstrapped startups who are crushing it in 2026",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-03T14:31+00:00",
-  "excerpt": "Europe’s startup ecosystem is often associated with major funding rounds, venture capital and ambitious expansion plans. However, some of the continent’s most interesting companies are taking a different approach, building their businesses without relying on…",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 4,
-  "angles": [],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "f7141f9a4697",
-  "url": "https://sifted.eu/articles/lovable-apps-expose-sensitive-user-data-researchers-find/",
-  "title": "Lovable apps expose sensitive user data, researchers find",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-03T13:20+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "041c386f0d41",
-  "url": "https://www.eu-startups.com/2026/11/turning-pollution-into-everyday-products-southamptons-virdi-raises-e2-6-million-to-transform-waste/",
-  "title": "Turning pollution into everyday products – Southampton’s Virdi raises €2.6 million to transform waste",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-03T12:35+00:00",
-  "excerpt": "Viridi, a British DeepTech that enables the transformation of waste carbon dioxide into chemical products, has closed a €2.6 million (£2.2 million) round to scale their technology, strengthen its team and support its expansion into Asia and the US. The round…",
-  "tags": [
-   "deep-tech",
-   "climate",
-   "europa"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€2.6M",
-   "musd": 2.86,
-   "stage": null,
-   "company": "Virdi"
-  },
-  "score": 10,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "f95b9a9a967e",
-  "url": "https://sifted.eu/articles/evertrue-capital-closes-17m-debut-fund/",
-  "title": "Ex-LocalGlobe partner closes $17m debut fund",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-03T12:00+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "fondi"
-  ],
-  "round": {
-   "amount": "$17M",
-   "musd": 17.0,
-   "stage": null,
-   "company": null
-  },
-  "score": 7,
-  "angles": [
-   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "7bdbafabfde0",
-  "url": "https://www.eu-startups.com/2026/11/4-evertrue-capital-raises-e15-million-debut-fund-backed-by-british-business-bank-and-phoenix-court/",
-  "title": "Evertrue Capital raises €15 million debut fund backed by British Business Bank and Phoenix Court",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-03T12:00+00:00",
-  "excerpt": "British VC firm Evertrue Capital, the debut fund of Yvonne Bajela, has closed at €15 million ($17 million) aiming to invest €299-€599k (£250k–£500k) at pre-Seed in founders building frontier technologies primarily in the UK and Europe. The fund is backed by…",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "fondi"
-  ],
-  "round": {
-   "amount": "€15M",
-   "musd": 16.5,
-   "stage": "Pre-seed",
-   "company": null
-  },
-  "score": 8,
-  "angles": [
-   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "f0c49356143e",
-  "url": "https://news.crunchbase.com/venture/october-2026-global-startup-funding-strong-china-deepseek/",
-  "title": "China’s Largest Startup Deal Ever Lifts Global Venture Funding To $59B In October",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-03T12:00+00:00",
-  "excerpt": "Global venture funding in October totaled $59 billion, a 45% jump from a year earlier, per Crunchbase data, in large part due to a record-setting $15.9 billion funding round for China’s DeepSeek.",
-  "tags": [],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [
-   "fondi"
-  ],
-  "round": {
-   "amount": "$59B",
-   "musd": 59000.0,
-   "stage": null,
-   "company": null
-  },
-  "score": 9,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?",
-   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "bc43d7dd0f57",
-  "url": "https://tech.eu/2026/11/03/riga-based-unitoq-raises-eur155k-in-pre-seed-to-make-real-estate-investment-more-accessible/",
-  "title": "Riga-based Unitoq raises €155K in pre-seed to make real estate investment more accessible",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-03T11:30+00:00",
-  "excerpt": "Latvian proptech startup Unitoq has raised €155,000 in apre-seed funding round from a syndicate of business angels, including membersof the Latvian Business Angel Network (LatBAN).Founded in 2026 by E...",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€0.2M",
-   "musd": 0.17,
-   "stage": "Pre-seed",
-   "company": "Riga-based Unitoq"
-  },
-  "score": 6,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-05T05:03+00:00"
- },
- {
-  "id": "84b0d2c0c336",
-  "url": "https://www.eu-startups.com/2026/11/freighttech-startup-conlio-secures-e6-4-million-to-expand-ai-powered-financial-automation-across-europe/",
-  "title": "FreightTech startup Conlio secures €6.4 million to expand AI-powered financial automation across Europe",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-03T10:49+00:00",
-  "excerpt": "Conlio, a German AI-powered financial operations platform for road freight forwarders, today announces a €6.4 million fundraise to expand across Europe – accelerating the automation of financial systems across freight. The fundraise was led by Piton Capital…",
-  "tags": [
-   "ai",
-   "europa"
-  ],
-  "topics": [
-   "vc-vs-pe"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€6.4M",
-   "musd": 7.04,
-   "stage": null,
-   "company": "Conlio"
-  },
-  "score": 10,
-  "angles": [
-   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "57e0353c06c2",
-  "url": "https://tech.eu/2026/11/03/cyberkord-raises-eur27m-to-automate-it-and-cybersecurity-operations-with-ai/",
-  "title": "CyberKord raises €2.7M to automate IT and cybersecurity operations with AI",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-03T10:47+00:00",
-  "excerpt": "Italian cybersecuritystartup CyberKord has raised €2.7 million in a pre-seed funding round tosupport the development of its AI-powered platform for automating IT andcybersecurity operations. The round...",
-  "tags": [
-   "ai",
-   "italia"
-  ],
-  "topics": [
-   "italia-ambizione"
-  ],
-  "watch": [
-   "Cyberkord"
-  ],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€2.7M",
-   "musd": 2.97,
-   "stage": "Pre-seed",
-   "company": "CyberKord"
-  },
-  "score": 17,
-  "angles": [
-   "Riguarda un fondo che segui (Cyberkord): preparati a commentarla al colloquio.",
-   "Il vero limite delle startup italiane è il capitale o la mentalità?"
-  ],
-  "first_seen": "2026-11-05T05:03+00:00"
- },
- {
-  "id": "ce86a0b9b089",
-  "url": "https://tech.eu/2026/11/03/ex-phoenix-court-partner-launches-17m-debut-solo-fund-to-discover-next-lovable/",
-  "title": "Ex-Phoenix Court partner launches $17M debut solo fund to discover next Lovable",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-03T10:45+00:00",
-  "excerpt": "A former partner at London VC firm Phoenix Court, who bet on fintech giant Wise and insurance unicorn Marshmallow, has launched her debut solo fund, a $17m fund looking to unearth Europe’s next AI suc...",
-  "tags": [
-   "ai",
-   "fintech",
-   "europa"
-  ],
-  "topics": [
-   "europa-usa"
-  ],
-  "watch": [],
-  "kinds": [
-   "fondi"
-  ],
-  "round": {
-   "amount": "$17M",
-   "musd": 17.0,
-   "stage": null,
-   "company": null
-  },
-  "score": 10,
-  "angles": [
-   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?",
-   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-11-05T05:03+00:00"
- },
- {
-  "id": "0e022216c2cb",
-  "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
-  "title": "How “reverse game theory” could keep AI agents in check",
-  "source": "MIT Technology Review",
-  "source_id": "mittr",
-  "recommended": true,
-  "date": "2026-11-03T10:43+00:00",
-  "excerpt": "A new approach known as “reverse game theory” aims to control powerful AI models by designing systems that incentivize them to stick to the rules. As AI models become more capable, safety researchers are scrambling to ensure they are “aligned” with human…",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-04T05:02+00:00"
- },
- {
-  "id": "1b48e2734a5f",
-  "url": "https://tech.eu/2026/11/03/vitroscope-raises-7m-to-turn-living-human-tissue-into-a-new-source-of-drug-discovery-data/",
-  "title": "Vitroscope raises $7M to turn living human tissue into a new source of drug discovery data",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-03T10:29+00:00",
-  "excerpt": "Vitroscope, a biotech company developing perfusion platforms to study immune activity, treatment responses and disease mechanisms in real time, has raised $7 million, comprising a $5 million seed roun...",
-  "tags": [
-   "deep-tech"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$7M",
-   "musd": 7.0,
-   "stage": "Seed",
-   "company": "Vitroscope"
-  },
-  "score": 6,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-05T05:03+00:00"
  }
 ]
