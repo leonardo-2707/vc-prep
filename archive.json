@@ -1,5 +1,333 @@
 [
  {
+  "id": "cb374e698d6b",
+  "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+  "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+  "source": "Crunchbase News",
+  "source_id": "crunchbase",
+  "recommended": false,
+  "date": "2026-12-11T18:58+00:00",
+  "excerpt": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.",
+  "tags": [
+   "ai",
+   "deep-tech"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$10B",
+   "musd": 10000.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "c3fab9120dbc",
+  "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+  "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-11T18:35+00:00",
+  "excerpt": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+  "tags": [
+   "ai",
+   "usa"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "5263ad0c38bb",
+  "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-11T16:10+00:00",
+  "excerpt": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+  "tags": [
+   "climate"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$320M",
+   "musd": 320.0,
+   "stage": null,
+   "company": "SpaceX-inspired heat pump startup"
+  },
+  "score": 9,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "e0517fd1408a",
+  "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/",
+  "title": "Graphcore cofounder seeks funds for new AI chip startup — reports",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-11T16:06+00:00",
+  "excerpt": "",
+  "tags": [
+   "ai",
+   "deep-tech"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 3,
+  "angles": [],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "fd1350157aec",
+  "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-11T16:05+00:00",
+  "excerpt": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+  "tags": [
+   "ai",
+   "usa"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "2ffa9af74d95",
+  "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+  "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+  "source": "MIT Technology Review",
+  "source_id": "mittr",
+  "recommended": true,
+  "date": "2026-12-11T13:10+00:00",
+  "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating…",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "6e8584b7e320",
+  "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+  "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+  "source": "Crunchbase News",
+  "source_id": "crunchbase",
+  "recommended": false,
+  "date": "2026-12-11T12:00+00:00",
+  "excerpt": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, our data shows. Looking ahead to 2027, venture investors see room for AI to lower the cost of lending and other financial services, but they differ on…",
+  "tags": [
+   "ai",
+   "fintech"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 2,
+  "angles": [],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "a4bc69d45222",
+  "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+  "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-11T06:13+00:00",
+  "excerpt": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+  "tags": [],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$24.5M",
+   "musd": 24.5,
+   "stage": null,
+   "company": null
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "459ebb90086e",
+  "url": "https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/",
+  "title": "The AI-native back office mapped: 134 companies billing the hours",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-11T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 3,
+  "angles": [],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "263e403ca27c",
+  "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "title": "Nvidia’s stock gives back its Huang bump entirely",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-11T00:55+00:00",
+  "excerpt": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+  "tags": [],
+  "topics": [
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "945a4ab452ed",
+  "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+  "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-10T22:26+00:00",
+  "excerpt": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+  "tags": [],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$90M",
+   "musd": 90.0,
+   "stage": null,
+   "company": "Runlayer"
+  },
+  "score": 9,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "81558f0d6564",
+  "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-10T21:20+00:00",
+  "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+  "tags": [
+   "deep-tech"
+  ],
+  "topics": [
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
+  "id": "5197fd6c4cc8",
+  "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+  "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-10T21:09+00:00",
+  "excerpt": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+  "tags": [
+   "ai",
+   "fintech"
+  ],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$3.8B",
+   "musd": 3750.0,
+   "stage": "Series E",
+   "company": null
+  },
+  "score": 11,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
+ },
+ {
   "id": "462c3e4ce92d",
   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
   "title": "Gemini in Chrome can now automatically apply saved AI skills",
@@ -294,6 +622,31 @@
    "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
   ],
   "first_seen": "2026-12-10T19:36+00:00"
+ },
+ {
+  "id": "cef1bd6f633b",
+  "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+  "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+  "source": "MIT Technology Review",
+  "source_id": "mittr",
+  "recommended": true,
+  "date": "2026-12-10T10:00+00:00",
+  "excerpt": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate…",
+  "tags": [
+   "ai",
+   "climate"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-11T20:47+00:00"
  },
  {
   "id": "c25fe7a9a592",
@@ -14791,372 +15144,6 @@
   "round": null,
   "score": 4,
   "angles": [],
-  "first_seen": "2026-11-08T04:57+00:00"
- },
- {
-  "id": "81e4cffc9954",
-  "url": "https://techcrunch.com/2026/11/06/pentagon-offers-battery-startup-6k-250m-loan-to-build-u-s-factory/",
-  "title": "Pentagon offers battery startup 6K $250M loan to build US factory",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-06T16:50+00:00",
-  "excerpt": "The Pentagon has conditionally approved a $250 million loan to help 6K scale up its microwave-plasma battery material manufacturing process.",
-  "tags": [
-   "climate"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "f959e1653374",
-  "url": "https://techcrunch.com/2026/11/06/fox-completes-its-22b-acquisition-of-roku/",
-  "title": "Fox completes its $22B acquisition of Roku",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-06T16:05+00:00",
-  "excerpt": "A few months after DOJ investigators were probing the deal, Fox just completed its $22B acquisition of the streaming giant Roku.",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round",
-   "exit"
-  ],
-  "round": {
-   "amount": "$22B",
-   "musd": 22000.0,
-   "stage": null,
-   "company": "Fox"
-  },
-  "score": 12,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo.",
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "7c70b636a2cf",
-  "url": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/",
-  "title": "Ramp data shows AI spending stalling just as Anthropic nears its IPO",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-06T15:54+00:00",
-  "excerpt": "AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders could challenge investor assumptions about AI hypergrowth.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 8,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?",
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "6d6dbf3adb27",
-  "url": "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/",
-  "title": "DefenceTech unicorn TEKEVER strengthens Nordic ambitions amid €520 million funding round",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-06T15:17+00:00",
-  "excerpt": "Portuguese DefenceTech scale-up TEKEVER has today announced that they have secured €13 million from EIFO as part of their Series D raise of €520 million ($580 million) at a €5.7 billion ($6.4 billion) valuation to support the company’s continued growth. The…",
-  "tags": [
-   "europa"
-  ],
-  "topics": [
-   "europa-usa",
-   "vc-vs-pe"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€520M",
-   "musd": 572.0,
-   "stage": "Series D",
-   "company": null
-  },
-  "score": 14,
-  "angles": [
-   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-08T04:57+00:00"
- },
- {
-  "id": "4a6109d50595",
-  "url": "https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/",
-  "title": "After blocking Muse, Amazon now lets users text Alexa to help them shop",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-06T14:10+00:00",
-  "excerpt": "Amazon said that the feature will roll out to millions of users in coming weeks.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "b5e1454ea0be",
-  "url": "https://sifted.eu/articles/sequoia-is-leaving-london-should-europe-be-worried/",
-  "title": "Sequoia is leaving London. Should Europe be worried?",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-06T13:36+00:00",
-  "excerpt": "",
-  "tags": [
-   "europa",
-   "usa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "937989bcc37a",
-  "url": "https://www.technologyreview.com/2026/11/06/1148154/the-download-humanoid-robot-cleaner-samsung-ai-chip-boom/",
-  "title": "The Download: a humanoid cleans house and Samsung builds for the AI boom",
-  "source": "MIT Technology Review",
-  "source_id": "mittr",
-  "recommended": true,
-  "date": "2026-11-06T13:10+00:00",
-  "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. I watched a humanoid robot clean my apartment. It felt like a taste of the future. —Grace Huckins When I saw an X post…",
-  "tags": [
-   "ai",
-   "deep-tech"
-  ],
-  "topics": [
-   "physical-ai"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "8a7c19daa19a",
-  "url": "https://www.eu-startups.com/2026/11/autostore-to-acquire-dutch-warehouse-and-horticulture-automation-firm-logiqs-for-up-to-e30-million/",
-  "title": "AutoStore to acquire Dutch warehouse and horticulture automation firm Logiqs for up to €30 million",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-06T13:04+00:00",
-  "excerpt": "AutoStore, a Norwegian company specialising in intelligent fulfilment, has announced an agreement to acquire Logiqs, a Maasdijk-based provider of roaming pallet Automated Storage and Retrieval Systems (AS/RS), for up to €30 million. AutoStore noted that it…",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 7,
-  "angles": [
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-08T04:57+00:00"
- },
- {
-  "id": "1f3694f5e3c9",
-  "url": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
-  "title": "Physicl raises $10M to make the digital world real enough for robots",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-06T13:00+00:00",
-  "excerpt": "Physicl is trying to solve the sim-to-real gap with a pipeline originally built to market goods online.",
-  "tags": [
-   "deep-tech"
-  ],
-  "topics": [
-   "physical-ai"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$10M",
-   "musd": 10.0,
-   "stage": null,
-   "company": "Physicl"
-  },
-  "score": 10,
-  "angles": [
-   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "a6b07da9a7df",
-  "url": "https://sifted.eu/articles/what-sequoia-london-exit-means-europe/",
-  "title": "What Sequoia’s London exit means for Europe",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-06T12:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "europa",
-   "usa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 8,
-  "angles": [
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "5b68be650e83",
-  "url": "https://news.crunchbase.com/ai/challenging-monopolies-semiconductors-anand-tensordyn/",
-  "title": "How To Challenge A Monopoly In The AI Age",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-06T12:00+00:00",
-  "excerpt": "AI chip startups can challenge the sector's Goliath's by building substantially better hardware for emerging inference demands, much as Juniper challenged Cisco with a new architecture suited to the internet’s rapid growth. To win customers, writes guest…",
-  "tags": [
-   "ai",
-   "deep-tech"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 4,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "e4341cf18914",
-  "url": "https://news.crunchbase.com/venture/october-2026-lead-startup-investors/",
-  "title": "General Catalyst Tops Lead Investors For October In Busy Month For US Startup Dealmaking",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-06T12:00+00:00",
-  "excerpt": "October was a busy month for U.S. startup funding, led by well-known venture investors with a healthy appetite for big deals. We take a look at active investor rankings across three categories: lead deal count, largest lead investments and total venture…",
-  "tags": [
-   "usa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "3aa255d099e4",
-  "url": "https://sifted.eu/articles/european-startups-defence-rollups-vc-sceptical/",
-  "title": "European startups are using rollup strategies for defence. Some VCs are sceptical",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-06T10:45+00:00",
-  "excerpt": "",
-  "tags": [
-   "deep-tech",
-   "europa"
-  ],
-  "topics": [
-   "europa-usa"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 7,
-  "angles": [
-   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
-  ],
-  "first_seen": "2026-11-07T04:56+00:00"
- },
- {
-  "id": "5e68b98fa73b",
-  "url": "https://www.eu-startups.com/2026/11/opinion-europes-quantum-startups-need-more-than-research-funding/",
-  "title": "OPINION: Europe’s quantum startups need more than research funding",
-  "source": "EU-Startups",
-  "source_id": "eustartups",
-  "recommended": false,
-  "date": "2026-11-06T10:25+00:00",
-  "excerpt": "According to McKinsey’s 2026 Quantum Technology Monitor, investment in quantum technology startups reached €11.15 billion ($12.6 billion) in 2025, 6.3 times more than a year earlier. Only 3% came from public sources, including governments, sovereign wealth…",
-  "tags": [
-   "deep-tech",
-   "fintech",
-   "europa"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "€11.2B",
-   "musd": 12265.0,
-   "stage": null,
-   "company": null
-  },
-  "score": 12,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
   "first_seen": "2026-11-08T04:57+00:00"
  }
 ]
