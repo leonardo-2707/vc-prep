@@ -1,5 +1,506 @@
 [
  {
+  "id": "39700460b2fc",
+  "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+  "title": "Orange Collective has a new playbook for AI-native venture capital",
+  "source": "TechCrunch",
+  "source_id": "techcrunch-venture",
+  "recommended": true,
+  "date": "2026-12-16T15:15+00:00",
+  "excerpt": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 3,
+  "angles": [],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "3aa12eeb82e4",
+  "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+  "title": "Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-16T14:25+00:00",
+  "excerpt": "",
+  "tags": [
+   "fintech"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "£38M",
+   "musd": 49.4,
+   "stage": null,
+   "company": "Credit card fintech Yonder"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "50a4dae2f9d5",
+  "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "title": "Making data security an advantage in the AI era",
+  "source": "MIT Technology Review",
+  "source_id": "mittr",
+  "recommended": true,
+  "date": "2026-12-16T13:00+00:00",
+  "excerpt": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they…",
+  "tags": [
+   "ai",
+   "deep-tech"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "80146809ee0b",
+  "url": "https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/",
+  "title": "QphoX powers up quantum connectivity with €25M Series A",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T13:00+00:00",
+  "excerpt": "Quantum interconnect company QphoX has raised €25 million ina Series A funding round co-led by Wind Capital and Santander Climate Fund. Theround also attracted new investors imec.xpand and Waves Capit...",
+  "tags": [
+   "deep-tech",
+   "climate"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€25M",
+   "musd": 27.5,
+   "stage": "Series A",
+   "company": null
+  },
+  "score": 9,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "39cfa5087508",
+  "url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+  "title": "MemStera raises €2.5M to tackle AI’s memory bottleneck with photonic memory",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T12:30+00:00",
+  "excerpt": "Dutch deeptech company MemStera has raised €2.5 millionin pre-seed funding to develop native photonic memory technology for AIinfrastructure. The round was led by Positron Ventures, with participation...",
+  "tags": [
+   "ai",
+   "deep-tech",
+   "europa"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€2.5M",
+   "musd": 2.75,
+   "stage": "Pre-seed",
+   "company": "MemStera"
+  },
+  "score": 10,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "2b897783f83e",
+  "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+  "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+  "source": "Crunchbase News",
+  "source_id": "crunchbase",
+  "recommended": false,
+  "date": "2026-12-16T12:00+00:00",
+  "excerpt": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its…",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race",
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [
+   "exit"
+  ],
+  "round": null,
+  "score": 9,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?",
+   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "f40fd643021a",
+  "url": "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/",
+  "title": "AI Clearing lands $32M Series B after near-sevenfold US revenue growth",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T11:30+00:00",
+  "excerpt": "AI Clearing, a leading provider of a proprietary artificial intelligence model created for infrastructure construction and progress monitoring, announced the closing of its Series B funding round at $...",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$32M",
+   "musd": 32.0,
+   "stage": "Series B",
+   "company": "AI Clearing"
+  },
+  "score": 7,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "5833e07b9087",
+  "url": "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/",
+  "title": "Doctario lands €915,000 pre-seed to automate private hospital billing",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T11:02+00:00",
+  "excerpt": "Doctario, a Munich-based healthtech startup that uses AI to help hospitals bill privately insured and self-paying patients, has disclosed a €915,000 pre-seed round. Backers include altitude, Recare fo...",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": null,
+   "musd": null,
+   "stage": "Pre-seed",
+   "company": "Doctario"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "2adae756febf",
+  "url": "https://tech.eu/2026/12/16/klarna-agrees-to-pay-16m-over-misleading-protection-promises/",
+  "title": "Klarna agrees to pay $16M over misleading protection allegations",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T10:50+00:00",
+  "excerpt": "Swedish fintech Klarna has agreed to pay $16m to settle allegations that it deceived consumers by falsely promising customer protection on every purchase made through its app and full and prompt refun...",
+  "tags": [
+   "fintech",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 4,
+  "angles": [],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "18de7fdae51c",
+  "url": "https://sifted.eu/articles/the-2027-burn-list/",
+  "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-16T10:40+00:00",
+  "excerpt": "",
+  "tags": [],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "f6eefcb9fc87",
+  "url": "https://tech.eu/2026/12/16/skaiy-raises-ps24m-to-make-renewable-energy-more-predictable/",
+  "title": "SKAIY raises £2.4M to make renewable energy more predictable",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T09:50+00:00",
+  "excerpt": "SKAIY,an AI energy technology company specialising in renewable power forecasting,has raised £2.4 million to accelerate the commercial deployment of itstechnology in the UK and internationally. The ro...",
+  "tags": [
+   "ai",
+   "climate",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "£2.4M",
+   "musd": 3.12,
+   "stage": null,
+   "company": "SKAIY"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "a4a6168d9899",
+  "url": "https://tech.eu/2026/12/16/morpheus-logistik-takes-flight-with-eur104m-financing-package/",
+  "title": "Morpheus Logistik takes flight with €10.4M financing package",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T09:00+00:00",
+  "excerpt": "Dortmund-based dronelogistics startup Morpheus Logistik has secured €10.4 million in financing,comprising a €4.4 million seed round and a separate €6 million loan backed by aguarantee from the German ...",
+  "tags": [
+   "deep-tech",
+   "europa"
+  ],
+  "topics": [
+   "physical-ai"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€10.4M",
+   "musd": 11.44,
+   "stage": "Seed",
+   "company": null
+  },
+  "score": 11,
+  "angles": [
+   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "969648809ce0",
+  "url": "https://tech.eu/2026/12/16/yonder-raises-50m-in-equity-and-debt-to-fuel-european-expansion/",
+  "title": "Yonder raises $50M in equity and debt to fuel European expansion",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T08:06+00:00",
+  "excerpt": "Yonder, the London-based fintech offering rewards-based credit and debit cards, has raised $50m in a new funding round, a mixture of equity and debt, as it looks to expand across Europe.The fintech la...",
+  "tags": [
+   "fintech",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$50M",
+   "musd": 50.0,
+   "stage": null,
+   "company": "Yonder"
+  },
+  "score": 10,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "2fd8b5dccfa2",
+  "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs/",
+  "title": "BEO powers up with €44M to cut Europe's industrial electricity costs",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-16T08:00+00:00",
+  "excerpt": "BEO (Battery Energy Organization), a providerof battery energy and power management solutions for industrial customers, hasraised €44 million in an oversubscribed Series A funding round led by QED Inv...",
+  "tags": [
+   "climate",
+   "europa"
+  ],
+  "topics": [
+   "climate-capex",
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€44M",
+   "musd": 48.4,
+   "stage": "Series A",
+   "company": null
+  },
+  "score": 13,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "8181bdb732c3",
+  "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
+  "title": "The DeepMind ethos reshaping London's tech scene",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-16T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "c592de3238f9",
+  "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
+  "title": "The corporates that made their first bets on European tech in 2026",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-16T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "4326a673db21",
+  "url": "https://sifted.eu/articles/british-business-bank-2026-investments/",
+  "title": "Inside the British Business Bank’s £2.5bn-a-year investment push as it becomes UK tech’s top growth investor",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-16T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "£2.5B",
+   "musd": 3250.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 11,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "79173baea64b",
+  "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+  "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+  "source": "TechCrunch",
+  "source_id": "techcrunch-venture",
+  "recommended": true,
+  "date": "2026-12-16T00:30+00:00",
+  "excerpt": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+  "tags": [
+   "usa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$335M",
+   "musd": 335.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 9,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
   "id": "8d295b7ed0b6",
   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -156,6 +657,26 @@
   "first_seen": "2026-12-16T00:18+00:00"
  },
  {
+  "id": "d2dc0f44e5dc",
+  "url": "https://tech.eu/2026/12/15/benemeat-makes-its-retail-debut-with-cultivated-meat-dog-food/",
+  "title": "BeneMeat makes its retail debut with cultivated-meat dog food",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T15:19+00:00",
+  "excerpt": "Czech company BeneMeat has brought its cultivated meat to European retail shelves for the first time through Coolty Meat, a wet dog food developed by FORZA10, part of Nasta Pet Food Group. The produ...",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 4,
+  "angles": [],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
   "id": "0f14ce5d6915",
   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
   "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -234,6 +755,59 @@
   "first_seen": "2026-12-16T00:18+00:00"
  },
  {
+  "id": "bcd678dae0d8",
+  "url": "https://tech.eu/2026/12/15/metari-raises-21m-to-recover-critical-metals-from-e-waste/",
+  "title": "Metari raises $2.1M to recover critical metals from e-waste",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T13:40+00:00",
+  "excerpt": "Metari Technologies, the company founded by Fuse Energy alumni to retrieve metal from global e-waste, today announced the successful closing of a $2.1 million pre-seed financing round. The round was l...",
+  "tags": [
+   "climate"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$2.1M",
+   "musd": 2.1,
+   "stage": "Pre-seed",
+   "company": "Metari"
+  },
+  "score": 6,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "354dbe26000b",
+  "url": "https://tech.eu/2026/12/15/atomico-and-eqt-back-new-brussels-lobbying-group-for-european-startups/",
+  "title": "Atomico and EQT back new Brussels lobbying group for European startups",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T13:28+00:00",
+  "excerpt": "A new Brussels-based lobbying group backed by some of Europe’s top tech investors has launched with the aim of powering European startups with more political heft.Startups for Europe (SfE) brings toge...",
+  "tags": [
+   "europa"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 6,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
   "id": "e767e21af069",
   "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
   "title": "The Download: Teaching robots to move and the AI clone economy",
@@ -258,6 +832,91 @@
    "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
   ],
   "first_seen": "2026-12-16T00:18+00:00"
+ },
+ {
+  "id": "5cc2daed118f",
+  "url": "https://tech.eu/2026/12/15/1komma5-takes-eu-to-court-over-germanys-eur352b-power-plant-subsidies/",
+  "title": "1KOMMA5° takes EU to court over Germany’s €35.2B power plant subsidies",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T13:02+00:00",
+  "excerpt": "1KOMMA5°, the Hamburg-based cleantech unicorn, has filed a lawsuit with the General Court of the European Union in Luxembourg. The legal action targets the European Commission's September 2, 2026 deci...",
+  "tags": [
+   "climate",
+   "europa",
+   "policy"
+  ],
+  "topics": [
+   "climate-capex",
+   "europa-usa",
+   "regime-28"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 10,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "4bfaf91b3cc3",
+  "url": "https://tech.eu/2026/12/15/360learning-acquires-simbel-to-bring-in-person-training-into-its-learning-platform/",
+  "title": "360Learning acquires Simbel to bring in-person training into its learning platform",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T12:48+00:00",
+  "excerpt": "360Learning, the AI-driven enterprise LMS that helps organisations close skills gaps through collaborative learning, has acquired Simbel, an AI-native training management system (TMS). The acquisition...",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "exit"
+  ],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "e52a7fa84aa8",
+  "url": "https://tech.eu/2026/12/15/british-business-bank-backs-gallos-and-joins-nato-investment-network/",
+  "title": "British Business Bank backs GALLOS and joins NATO investment network",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T12:32+00:00",
+  "excerpt": "The British Business Bank has invested £10 million into GALLOS Technologies, the Bank's first investment in a defence company builder, as part of an oversubscribed £35 million fundraise. This announc...",
+  "tags": [
+   "deep-tech",
+   "europa"
+  ],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "£10M",
+   "musd": 13.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 11,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
  },
  {
   "id": "9eb48f9693ec",
@@ -383,6 +1042,125 @@
   "first_seen": "2026-12-16T00:18+00:00"
  },
  {
+  "id": "7ee8d4903288",
+  "url": "https://tech.eu/2026/12/15/bootstrap-europe-tops-400m-across-two-investment-strategies-as-fund-iv-reaches-eur183m/",
+  "title": "Bootstrap Europe tops $400M across two investment strategies as Fund IV reaches €183M",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T09:15+00:00",
+  "excerpt": "Europeanventure and growth debt firm Bootstrap Europe has raised more than $400 millionover the past 12 months, driven by the latest close of its Fund IV at €183million, including side vehicles, and t...",
+  "tags": [
+   "europa"
+  ],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "fondi"
+  ],
+  "round": {
+   "amount": "$400M",
+   "musd": 400.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 11,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "9278444a6e66",
+  "url": "https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai/",
+  "title": "Mentiora raises €12M to build the customer data layer for enterprise AI",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T09:00+00:00",
+  "excerpt": "AIstartup Mentiora has raised €12 million in a seed funding round led byOneTarget. The investor has backed Mentiora from the outset, supporting itsgrowth and helping it secure its first enterprise cus...",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€12M",
+   "musd": 13.2,
+   "stage": "Seed",
+   "company": "Mentiora"
+  },
+  "score": 7,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "6e774a3da6b8",
+  "url": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/",
+  "title": "Amorphous raises $2.3M to analyse hospital patient data using AI",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T08:55+00:00",
+  "excerpt": "An Oxford-based healthtech founded by University of Oxford researchers that uses AI to analyse vast amounts of hospital patient data has emerged from stealth with a $2.3m pre-seed funding round.The ro...",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$2.3M",
+   "musd": 2.3,
+   "stage": "Pre-seed",
+   "company": "Amorphous"
+  },
+  "score": 6,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
+  "id": "9289cae8e7aa",
+  "url": "https://tech.eu/2026/12/15/polands-trueengage-raises-15m-to-unify-customer-conversations-across-chat-voice-and-video/",
+  "title": "Poland’s TrueEngage raises $1.5M to unify customer conversations across chat, voice and video",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T08:26+00:00",
+  "excerpt": "TrueEngage,a company developing technology that connects digital communication channelswith existing customer service platforms, has raised $1.5 million in a seedround backed by 24Ventures, Digital Oc...",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$1.5M",
+   "musd": 1.5,
+   "stage": "Seed",
+   "company": "TrueEngage"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
+ },
+ {
   "id": "2897132784fb",
   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
   "title": "AI taught robots to think. Now they need to learn to move.",
@@ -406,6 +1184,39 @@
    "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
   ],
   "first_seen": "2026-12-16T00:18+00:00"
+ },
+ {
+  "id": "4ec971dd593c",
+  "url": "https://tech.eu/2026/12/15/ionkraft-secures-eur9m-series-a-to-accelerate-the-shift-to-recyclable-packaging/",
+  "title": "IonKraft secures €9M Series A to accelerate the shift to recyclable packaging",
+  "source": "Tech.eu",
+  "source_id": "techeu",
+  "recommended": false,
+  "date": "2026-12-15T08:00+00:00",
+  "excerpt": "Deeptech startup IonKraft has raised €9 million in a Series A fundinground led by early-stage investor Planet A. The round also saw participationfrom new investors Beiersdorf and Henkel Ventures, alon...",
+  "tags": [
+   "deep-tech",
+   "climate"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€9M",
+   "musd": 9.9,
+   "stage": "Series A",
+   "company": "IonKraft"
+  },
+  "score": 8,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-16T15:20+00:00"
  },
  {
   "id": "bf80919fd8bd",
@@ -14453,701 +15264,5 @@
    "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
   ],
   "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "93540529889a",
-  "url": "https://sifted.eu/articles/exclusive-unity-nvidia-emulate/",
-  "title": "Exclusive: Nvidia and Unity join Emulate’s $700m fundraise",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T13:40+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [
-   "nvidia-vc",
-   "vc-vs-pe"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 7,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "4333b4d93ceb",
-  "url": "https://sifted.eu/articles/nscale-ipo-nvidia-delay/",
-  "title": "UK AI startup Nscale weighs delaying $35bn IPO amid tech sell-off",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T13:24+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai",
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 8,
-  "angles": [
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "6f8d2d9c3200",
-  "url": "https://news.crunchbase.com/fintech/nubank-alum-colombia-startup-palomma-ai-rental-services/",
-  "title": "Exclusive: Nubank Alum Raises $14M For Colombia’s Palomma To Tackle Rent Payments, Landlord Financing",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-11T13:00+00:00",
-  "excerpt": "Colombia-based startup, Palomma, has raised $10 million in Series A funding led by Mexican venture firm Cometa to expand its financial services business for landlords, tenants and property managers, Crunchbase News has exclusively learned.",
-  "tags": [
-   "fintech"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$14M",
-   "musd": 14.0,
-   "stage": "Series A",
-   "company": "Nubank Alum"
-  },
-  "score": 7,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "4950fb02daaf",
-  "url": "https://sifted.eu/articles/jobs-of-the-future-creator-in-residence/",
-  "title": "Jobs of the future: Creator in residence",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T10:45+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "e28ff692f118",
-  "url": "https://techcrunch.com/2026/11/10/nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn/",
-  "title": "Nvidia’s crisis has corporate governance experts reaching for the popcorn",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-11T07:30+00:00",
-  "excerpt": "The governance experts we talked to say nobody has seen anything like what's unfolding right now.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "530dc22a9ea9",
-  "url": "https://sifted.eu/articles/palantir-nhs-contract-procurement-startups-sovereignty/",
-  "title": "Who could replace Palantir in the NHS?",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T05:00+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "c68bad864497",
-  "url": "https://sifted.eu/articles/defence-mistt-fundraise-next-gps-data-autonomous-systems-world-models/",
-  "title": "Defence startup Mistt raises £5m to build the ‘next GPS’ for autonomous systems and AI",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T05:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai",
-   "deep-tech"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "£5M",
-   "musd": 6.5,
-   "stage": null,
-   "company": "Mistt"
-  },
-  "score": 7,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "7168da455b1b",
-  "url": "https://sifted.eu/articles/europes-chips-startups-mapped-113-companies-building-the-hardware-behind-ai/",
-  "title": "Europe’s chips startups mapped: 113 companies building the hardware behind AI",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T05:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai",
-   "deep-tech",
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "993aa8b10610",
-  "url": "https://sifted.eu/articles/why-europes-ai-founders-are-opening-accounting-and-law-firms/",
-  "title": "Why Europe’s AI founders are opening accounting and law firms",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T05:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai",
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "571fb0494bf3",
-  "url": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-  "title": "OpenAI acquires Odessia, travel startup created by Sonder founder",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T21:08+00:00",
-  "excerpt": "OpenAI has not yet said what its plans are for the future of travel. But Sonder founder Francis Davidson is a well-known figure in the travel industry.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 8,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?",
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "c012fc7ecd62",
-  "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-  "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T20:52+00:00",
-  "excerpt": "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI and Anthropic to register, disclose safety practices, and report critical incidents or face fines.",
-  "tags": [
-   "ai",
-   "usa"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "fe7c43dd8a50",
-  "url": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/",
-  "title": "Proximal Ventures raises debut fund to back startups bringing AI to drug development",
-  "source": "TechCrunch",
-  "source_id": "techcrunch-venture",
-  "recommended": true,
-  "date": "2026-11-10T20:47+00:00",
-  "excerpt": "Former SignalFire investor Sahir Raoof raises $27.5 million for new fund targeting AI in pharma.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "vc-vs-pe"
-  ],
-  "watch": [],
-  "kinds": [
-   "fondi"
-  ],
-  "round": {
-   "amount": "$27.5M",
-   "musd": 27.5,
-   "stage": null,
-   "company": null
-  },
-  "score": 9,
-  "angles": [
-   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
-   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "b989144445c5",
-  "url": "https://techcrunch.com/2026/11/10/x-energy-gets-green-light-to-build-its-first-small-modular-nuclear-reactors/",
-  "title": "X-energy gets green light to build its first small modular nuclear reactors",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T20:43+00:00",
-  "excerpt": "X-energy received a construction permit from the U.S. Nuclear Regulatory Commission to build four reactors in Texas.",
-  "tags": [
-   "climate",
-   "usa",
-   "policy"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "e18f58ec7dc7",
-  "url": "https://techcrunch.com/2026/11/10/all-7-anthropic-founders-will-each-cash-out-about-250m-in-ipo/",
-  "title": "All 7 Anthropic founders will each cash out about $250M in IPO",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T19:57+00:00",
-  "excerpt": "Each of the seven co-founders plans to sell exactly the same number of shares in the IPO, which would bring each of them about $250 million in cash at the midpoint of the price range while leaving the group in control of the company.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 8,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?",
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "7739f93bab44",
-  "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
-  "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T19:23+00:00",
-  "excerpt": "The deal comes a few weeks after Oura postponed its up to $2.2 billion IPO indefinitely, citing “uncertainty in the IPO market.”",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 6,
-  "angles": [
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "6fcd75d626dd",
-  "url": "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/",
-  "title": "PSI is trying to make a business out of AI-driven scientific discovery",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T19:03+00:00",
-  "excerpt": "PSI used an unreleased Anthropic model to answer a fundamental question about quantum computing that scientists have pursued for nearly two decades.",
-  "tags": [
-   "ai",
-   "deep-tech"
-  ],
-  "topics": [
-   "ai-race",
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 7,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "7283860a9cf0",
-  "url": "https://news.crunchbase.com/ai/anthropic-record-ipo-ant-public-market-debut-spcx/",
-  "title": "Anthropic Seeks Record $88.5B Tied To Public Market Debut",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-10T18:51+00:00",
-  "excerpt": "Anthropic is seeking to secure up to $88.5 billion in its planned IPO and a concurrent private placement, potentially making it the largest-ever fundraise tied to a public market debut. On Tuesday, the AI giant submitted an updated S-1 filing for its upcoming…",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race",
-   "vc-vs-pe"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 6,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "445fc6287a33",
-  "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/",
-  "title": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T18:49+00:00",
-  "excerpt": "OpenAI is looking to make ChatGPT a more robust consumer discovery engine, and a host of new features seek to empower businesses to help it do that.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "af7403b45639",
-  "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-  "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T17:30+00:00",
-  "excerpt": "As participants talk, Claude can draft the plan being discussed, map out a timeline on a whiteboard, answer questions in the meeting chat, and access connected work apps to retrieve information, such as last year's figures.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "9922bcaa36cd",
-  "url": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "title": "Nvidia CEO Jensen Huang’s affair with alleged Chinese spy: a timeline",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T17:04+00:00",
-  "excerpt": "The affair could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-  "tags": [
-   "ai",
-   "usa"
-  ],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "1254b83d645d",
-  "url": "https://sifted.eu/articles/mistral-copyright-law-proposal/",
-  "title": "Mistral pushes back on new AI copyright proposals, sparking outcry from creatives",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-10T17:04+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "b1869a376f96",
-  "url": "https://sifted.eu/articles/jensen-huang-pulls-out-of-elevenlabs-summit-amid-controversy/",
-  "title": "Jensen Huang pulls out of ElevenLabs Summit amid controversy",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-10T12:12+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "cf64ccd8c061",
-  "url": "https://news.crunchbase.com/venture/october-2026-unicorn-board-gains-34-tops-1900-ai-defense/",
-  "title": "The Crunchbase Unicorn Board Tops 1,900 Companies In October, With 34 Companies Joining — Half Under 4 Years Old",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-10T12:00+00:00",
-  "excerpt": "A total of 34 companies joined The Crunchbase Unicorn Board in October, adding more than $96 billion in value and $14.8 billion in total funding to the board. The board also reached a new record of 1,900 private companies last month, along with a new record…",
-  "tags": [],
-  "topics": [
-   "europa-usa"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 4,
-  "angles": [
-   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "caa6d4e8116e",
-  "url": "https://news.crunchbase.com/ai/startup-founder-diy-patents-legal-liabiity-drapkin-mutter-landfall/",
-  "title": "Startup Founders Are Using AI To File Patents. Here’s Where DIY Becomes A Liability.",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-10T12:00+00:00",
-  "excerpt": "AI can help startups reduce patent preparation costs, but DIY applications may overlook critical issues. In this guest commentary, attorneys Michael Drapkin and Nathan Mutter of AI-Native law firm Landfall IP, argue that combining AI with legal expertise can…",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "4a1f5bb97f83",
-  "url": "https://sifted.eu/articles/nvidia-bet-hiverge-plural-raise/",
-  "title": "Exclusive: Nvidia bet Hiverge quietly raises $19.4m backed by Plural",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-10T11:45+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$19.4M",
-   "musd": 19.4,
-   "stage": null,
-   "company": "Nvidia bet Hiverge quietly"
-  },
-  "score": 10,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "96b03c130906",
-  "url": "https://sifted.eu/articles/sumary-seed-fundraise/",
-  "title": "AI accounting startup Sumary raises $25m seed",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-10T06:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$25M",
-   "musd": 25.0,
-   "stage": "Seed",
-   "company": "Sumary"
-  },
-  "score": 8,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "0bfbcdd3ac6f",
-  "url": "https://sifted.eu/articles/gabriel-attal-presidential-candidate-french-tech/",
-  "title": "Gabriel Attal: the French presidential candidate wooing the tech world",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-10T05:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "ecf2f56c698f",
-  "url": "https://sifted.eu/articles/private-markets-startups-to-watch/",
-  "title": "10 private markets startups to watch, according to VCs",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-10T05:00+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-11T05:04+00:00"
- },
- {
-  "id": "300f254d6db3",
-  "url": "https://techcrunch.com/2026/11/09/jensen-huangs-alleged-honeypot-scandal-has-inspired-some-top-notch-memes/",
-  "title": "Jensen Huang’s alleged honeypot scandal has inspired some top-notch memes",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-10T04:34+00:00",
-  "excerpt": "The internet is having a field day with Nvidia's Jensen Huang's alleged honeypot scandal.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-10T04:58+00:00"
  }
 ]
