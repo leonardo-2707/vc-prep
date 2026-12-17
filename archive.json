@@ -1,5 +1,403 @@
 [
  {
+  "id": "c4485a8a931d",
+  "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
+  "title": "In data: the European hubs that won big in 2026",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-17T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "d9be076e983d",
+  "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows/",
+  "title": "Was 2026 a good year for European tech? Sifted’s reporters on their highs and lows",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-17T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "115cc8e2ea78",
+  "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
+  "title": "‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-17T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "ai",
+   "usa"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "578819d0083c",
+  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T00:21+00:00",
+  "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "ed64d9169f1f",
+  "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+  "title": "Revolut launches credit cards in the UK",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-17T00:01+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "c19ea328851b",
+  "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+  "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+  "source": "TechCrunch",
+  "source_id": "techcrunch-venture",
+  "recommended": true,
+  "date": "2026-12-16T22:40+00:00",
+  "excerpt": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+  "tags": [
+   "fintech"
+  ],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "fondi"
+  ],
+  "round": {
+   "amount": "$1.5B",
+   "musd": 1500.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 10,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "c415266cbe71",
+  "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+  "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T22:30+00:00",
+  "excerpt": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+  "tags": [
+   "deep-tech",
+   "policy"
+  ],
+  "topics": [
+   "physical-ai"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "3757a2e5eca8",
+  "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+  "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T20:40+00:00",
+  "excerpt": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "85874d110fab",
+  "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T20:40+00:00",
+  "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "tags": [],
+  "topics": [
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "21428610be62",
+  "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T19:13+00:00",
+  "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+  "tags": [],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$1B",
+   "musd": 1000.0,
+   "stage": null,
+   "company": "focused on agent safety,"
+  },
+  "score": 9,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "c8e5bc1811e8",
+  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T18:00+00:00",
+  "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "exit"
+  ],
+  "round": null,
+  "score": 6,
+  "angles": [
+   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "7129fd8700b3",
+  "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+  "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T17:17+00:00",
+  "excerpt": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+  "tags": [
+   "climate"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "99a25e3cf5ef",
+  "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+  "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T16:03+00:00",
+  "excerpt": "That can fund a lot of nuclear weapons.",
+  "tags": [
+   "climate"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "07a97e6e0ca0",
+  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T15:54+00:00",
+  "excerpt": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$3B",
+   "musd": 3000.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 11,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "644c5bf220cc",
+  "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+  "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-16T15:53+00:00",
+  "excerpt": "",
+  "tags": [],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "$10M",
+   "musd": 10.0,
+   "stage": "Pre-seed",
+   "company": "SpaceX alum"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
+  "id": "d4a114562e86",
+  "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+  "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-16T15:43+00:00",
+  "excerpt": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-17T10:55+00:00"
+ },
+ {
   "id": "39700460b2fc",
   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
   "title": "Orange Collective has a new playbook for AI-native venture capital",
@@ -14885,384 +15283,5 @@
    "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
   ],
   "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "c690667cf93b",
-  "url": "https://sifted.eu/articles/accel-30m-spatial-ai-defence-startup-se3/",
-  "title": "Accel leads $30m Series A for spatial AI defence startup SE3",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T09:14+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai",
-   "deep-tech"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$30M",
-   "musd": 30.0,
-   "stage": "Series A",
-   "company": null
-  },
-  "score": 8,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "c07013f89d4b",
-  "url": "https://sifted.eu/articles/how-ai-is-changing-procurement-and-supply-chains/",
-  "title": "How AI is changing procurement and supply chains",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T09:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "c4fda9be9dd3",
-  "url": "https://sifted.eu/articles/15-german-startups-to-watch-2026-vc/",
-  "title": "15 German startups to watch in 2026, according to VCs",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T05:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "f3c7d41a5468",
-  "url": "https://sifted.eu/articles/exclusive-orakl-oncology-fundraise/",
-  "title": "Exclusive: Orakl Oncology raises $34m to test cancer drugs on ‘virtual patients’",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T05:00+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$34M",
-   "musd": 34.0,
-   "stage": null,
-   "company": "Orakl Oncology"
-  },
-  "score": 8,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "340ef00f8c4d",
-  "url": "https://sifted.eu/articles/european-chips-funding-almost-quadruples-as-investors-back-nvidias-inference-challengers/",
-  "title": "European chips funding almost quadruples as investors back Nvidia’s inference challengers",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T05:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "deep-tech",
-   "europa"
-  ],
-  "topics": [
-   "ai-race",
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 9,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "cb6a3f1e231a",
-  "url": "https://sifted.eu/articles/six-european-scientists-building-startups-in-stealth/",
-  "title": "Six European scientists building startups in stealth",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T05:00+00:00",
-  "excerpt": "",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "df5c4c0af68f",
-  "url": "https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/",
-  "title": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-12T03:13+00:00",
-  "excerpt": "Nvidia has no succession plan and a CEO in hot water, so we’ve drafted a shortlist.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "b91248042740",
-  "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
-  "title": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-11T23:28+00:00",
-  "excerpt": "As soon as Wednesday evening, Nvidia's board could decide to remove its founder and CEO of 33 years.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "d8ef3fe6591f",
-  "url": "https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/",
-  "title": "Jensen Huang accused of having another affair — with an Nvidia exec",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-11T23:17+00:00",
-  "excerpt": "Jensen Huang, who has come under fire for admitting to an affair with a woman accused of being a Chinese intelligence agent, has been accused of having a separate affair with an Nvidia subordinate.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "c66a87c7d400",
-  "url": "https://techcrunch.com/2026/11/11/olaf-sakkers-is-betting-he-can-beat-the-emerging-manager-squeeze/",
-  "title": "Olaf Sakkers is betting he can beat the emerging-manager squeeze",
-  "source": "TechCrunch",
-  "source_id": "techcrunch-venture",
-  "recommended": true,
-  "date": "2026-11-11T20:04+00:00",
-  "excerpt": "Entering into the world of venture capital has never been easy, especially as a first-time fund manager. But it's especially daunting right now. Olaf Sakkers has spent the past five years proving that difficult doesn't mean impossible.",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "6f3c74a04fea",
-  "url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
-  "title": "With $720M round, Britain’s Fractile gets a leg up in the race for AI chips",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-11T19:34+00:00",
-  "excerpt": "Fractile has now become one of the top-funded players in the race for purpose-built AI chips.",
-  "tags": [
-   "ai",
-   "deep-tech",
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$720M",
-   "musd": 720.0,
-   "stage": null,
-   "company": "Fractile"
-  },
-  "score": 11,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "94fcbf10f807",
-  "url": "https://techcrunch.com/2026/11/11/congress-to-call-jensen-huang-in-to-answer-for-alleged-chinese-spy-affair/",
-  "title": "Congress to call Jensen Huang in to answer for alleged Chinese spy affair",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-11T19:22+00:00",
-  "excerpt": "Nvidia CEO Jensen Huang has until the end of the day Wednesday to answer a call from House Republicans for a closed-door briefing on his affair with alleged Chinese spy.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "c7dc2a35ac07",
-  "url": "https://www.technologyreview.com/2026/11/11/1148308/un-climate-talks/",
-  "title": "What to know about this year’s UN climate talks",
-  "source": "MIT Technology Review",
-  "source_id": "mittr",
-  "recommended": true,
-  "date": "2026-11-11T17:00+00:00",
-  "excerpt": "It’s that time of year again: Thousands of delegates, lobbyists, and journalists are gathered for the annual UN climate talks, taking place this time in Antalya, Turkey. COP31 officially kicked off on November 8, marking the beginning of negotiations on one…",
-  "tags": [
-   "climate"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "2ed3a890d3d8",
-  "url": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
-  "title": "OpenAI’s quarterly revenue reportedly crosses $10B for the first time",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-11T16:14+00:00",
-  "excerpt": "Sales of $10 billion represents an almost 50% jump from revenue of $6.7 billion the company recorded in the second quarter.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "1d90346186d2",
-  "url": "https://sifted.eu/articles/fractile-confirms-540m-raise-first-revealed-by-sifted/",
-  "title": "Fractile confirms £540m raise first revealed by Sifted",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-11T16:09+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "£540M",
-   "musd": 702.0,
-   "stage": null,
-   "company": null
-  },
-  "score": 9,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
- },
- {
-  "id": "0ccfb511c0c8",
-  "url": "https://techcrunch.com/2026/11/11/plurai-wants-to-help-ai-agents-work-better-using-the-same-approach-that-helped-get-self-driving-cars-to-roads/",
-  "title": "Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-11T14:00+00:00",
-  "excerpt": "Like the end-to-end models trained to drive cars, AI agents are probabilistic systems operating in unpredictable environments.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "physical-ai"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
-  ],
-  "first_seen": "2026-11-12T05:05+00:00"
  }
 ]
