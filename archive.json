@@ -1,5 +1,320 @@
 [
  {
+  "id": "908220294277",
+  "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+  "title": "Europe’s most active deeptech investors of 2026",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-18T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "deep-tech",
+   "europa"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "65fe4f79c2f6",
+  "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+  "title": "The European startups which became unicorns in 2026",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-18T05:00+00:00",
+  "excerpt": "",
+  "tags": [
+   "europa"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "34127d6aefbd",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-18T01:32+00:00",
+  "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "c58dc2e61b8f",
+  "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-18T01:02+00:00",
+  "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+  "tags": [
+   "deep-tech"
+  ],
+  "topics": [
+   "climate-capex",
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "5c6ac54c7408",
+  "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+  "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T22:55+00:00",
+  "excerpt": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+  "tags": [
+   "deep-tech",
+   "usa"
+  ],
+  "topics": [
+   "physical-ai"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "f5bb7c120a91",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T20:52+00:00",
+  "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "tags": [],
+  "topics": [
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "4c1ecd2700a0",
+  "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T19:30+00:00",
+  "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a…",
+  "tags": [
+   "climate"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "460b149b75d2",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T18:29+00:00",
+  "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "b7179f5afc54",
+  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T18:00+00:00",
+  "excerpt": "Claude can also now live translate a conversation with another person",
+  "tags": [],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "8a351246812d",
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T17:42+00:00",
+  "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+  "tags": [
+   "ai",
+   "deep-tech"
+  ],
+  "topics": [
+   "nvidia-vc"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "4ac2263e71ba",
+  "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+  "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-17T16:00+00:00",
+  "excerpt": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+  "tags": [
+   "deep-tech"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "8345d8b48e91",
+  "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
+  "title": "Burnham pushes AI sovereignty in 10-year plan for UK",
+  "source": "Sifted",
+  "source_id": "sifted",
+  "recommended": true,
+  "date": "2026-12-17T15:26+00:00",
+  "excerpt": "",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
+  "id": "fed1539adeff",
+  "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+  "title": "Why This VC Plans His Exit Before He Even Invests",
+  "source": "Crunchbase News",
+  "source_id": "crunchbase",
+  "recommended": false,
+  "date": "2026-12-17T12:00+00:00",
+  "excerpt": "Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in the company.",
+  "tags": [],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round",
+   "exit"
+  ],
+  "round": {
+   "amount": "$1M",
+   "musd": 1.0,
+   "stage": null,
+   "company": null
+  },
+  "score": 9,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo.",
+   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
+  ],
+  "first_seen": "2026-12-18T10:29+00:00"
+ },
+ {
   "id": "c4485a8a931d",
   "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
   "title": "In data: the European hubs that won big in 2026",
@@ -14964,323 +15279,6 @@
   "score": 5,
   "angles": [
    "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "3903c89c61e5",
-  "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
-  "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-12T18:39+00:00",
-  "excerpt": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "ai-race",
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 10,
-  "angles": [
-   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?",
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "5c8a7e2ce9e4",
-  "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
-  "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-12T17:36+00:00",
-  "excerpt": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 8,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?",
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "3466d4d1c300",
-  "url": "https://sifted.eu/articles/jensen-huangs-nvidia-exit-shakes-european-tech/",
-  "title": "Jensen Huang’s Nvidia exit shakes European tech",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T17:19+00:00",
-  "excerpt": "",
-  "tags": [
-   "europa"
-  ],
-  "topics": [
-   "nvidia-vc",
-   "europa-usa"
-  ],
-  "watch": [],
-  "kinds": [
-   "exit"
-  ],
-  "round": null,
-  "score": 12,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?",
-   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "aff4b2c65530",
-  "url": "https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/",
-  "title": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-12T16:32+00:00",
-  "excerpt": "Nvidia's ousted CEO Jensen Huang's downfall isn’t just your run-of-the-mill salacious billionaire sex scandal. He was using his influence to push the AI industry in some very specific ways.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "44722bd03025",
-  "url": "https://techcrunch.com/2026/11/12/trump-floats-apple-chairman-tim-cook-as-jensen-huangs-successor/",
-  "title": "Trump floats Apple chairman Tim Cook as Jensen Huang’s successor",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-12T16:12+00:00",
-  "excerpt": "In a post on Truth Social, President Trump says only one man can take Jensen Huang's place as head of Nvidia: Tim Cook.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "1447c52b300c",
-  "url": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
-  "title": "Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-12T15:37+00:00",
-  "excerpt": "Nvidia CFO Colette Kress is taking over as an interim replacement for longtime CEO Jensen Huang, who is embroiled in scandal.",
-  "tags": [],
-  "topics": [
-   "nvidia-vc"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Le Big Tech che investono nelle startup accelerano il mercato o lo distorcono?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "bfccb2d38562",
-  "url": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/",
-  "title": "Norwest pushes deeper into AI with new $4B fund",
-  "source": "TechCrunch",
-  "source_id": "techcrunch-venture",
-  "recommended": true,
-  "date": "2026-11-12T15:18+00:00",
-  "excerpt": "This is the investment firm's largest fund to date.",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "826fc4b4641f",
-  "url": "https://sifted.eu/articles/sifted-podcast-northzone-northstars/",
-  "title": "Why is Northzone betting on scouts as Sequoia walks away?",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T15:18+00:00",
-  "excerpt": "",
-  "tags": [
-   "usa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "a730a278a9c5",
-  "url": "https://www.technologyreview.com/2026/11/12/1148444/the-download-cop31-climate-talks-cognitive-immortality/",
-  "title": "The Download: COP31’s climate challenge and the quest for immortality",
-  "source": "MIT Technology Review",
-  "source_id": "mittr",
-  "recommended": true,
-  "date": "2026-11-12T13:10+00:00",
-  "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. What to know about this year’s UN climate talks Thousands of delegates, lobbyists, and journalists have gathered in…",
-  "tags": [
-   "climate"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "7e2ff147073f",
-  "url": "https://news.crunchbase.com/ai/startup-founders-reduce-platform-risk-filippenko-intch/",
-  "title": "How Founders Can Reduce Platform Risk Before It Threatens Growth",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-12T12:00+00:00",
-  "excerpt": "Founders should treat dependence on app stores as infrastructure risk, since a sudden removal can disrupt customer access, subscriptions and revenue with no reliable path to reinstatement. Sharing his experience, Yakov Filippenko, founder and CEO of Intch…",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "f6b2fbf79320",
-  "url": "https://news.crunchbase.com/venture/protein-startups-raise-funding-medici/",
-  "title": "VCs Are Still Chasing Protein, Even As Fake Meat Falls Out Of Favor",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-12T12:00+00:00",
-  "excerpt": "Recent startup investment has shifted away from meat substitutes and toward stuffing more protein into other packaged foods and drinks. It’s a fad that’s obvious on supermarket shelves, where startups and established brands alike relentlessly tout the added…",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "26d3f6b801c4",
-  "url": "https://sifted.eu/articles/drone-startup-uforce-fundraise-uk-national-wealth-fund-scoop/",
-  "title": "Drone startup Uforce raises $700m backed by Valor Equity Partners, UK National Wealth Fund",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T10:10+00:00",
-  "excerpt": "",
-  "tags": [
-   "deep-tech",
-   "fintech",
-   "europa"
-  ],
-  "topics": [
-   "physical-ai"
-  ],
-  "watch": [],
-  "kinds": [
-   "fondi"
-  ],
-  "round": {
-   "amount": "$700M",
-   "musd": 700.0,
-   "stage": null,
-   "company": null
-  },
-  "score": 12,
-  "angles": [
-   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?",
-   "Cosa dice questa raccolta sull'appetito degli LP per il venture capital in questo momento?"
-  ],
-  "first_seen": "2026-11-13T05:03+00:00"
- },
- {
-  "id": "2e7fcd87df5a",
-  "url": "https://sifted.eu/articles/softbank-leads-500m-round-for-agile-robots/",
-  "title": "SoftBank leads $500m round for Agile Robots",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-12T09:41+00:00",
-  "excerpt": "",
-  "tags": [
-   "deep-tech"
-  ],
-  "topics": [
-   "physical-ai"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$500M",
-   "musd": 500.0,
-   "stage": null,
-   "company": null
-  },
-  "score": 11,
-  "angles": [
-   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
   ],
   "first_seen": "2026-11-13T05:03+00:00"
  }
