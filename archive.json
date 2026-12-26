@@ -1,5 +1,29 @@
 [
  {
+  "id": "9511fc155b2f",
+  "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+  "title": "A look back at the European unicorns of 2026",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-25T23:45+00:00",
+  "excerpt": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+  "tags": [
+   "europa"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2026-12-26T10:56+00:00"
+ },
+ {
   "id": "95c68ee57018",
   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -15293,34 +15317,5 @@
   "score": 3,
   "angles": [],
   "first_seen": "2026-11-18T12:59+00:00"
- },
- {
-  "id": "6cd5aab7f465",
-  "url": "https://tech.eu/2026/11/18/goldman-sachs-leads-280m-funding-round-in-payhawk/",
-  "title": "Goldman Sachs leads $280M funding round in Payhawk",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-18T08:32+00:00",
-  "excerpt": "Payhawk, the Bulgaria-founded spend management platform, has raised a $280m Series C funding round, led by new investor Goldman Sachs, as it looks to build the finance operating system for the AI era....",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$280M",
-   "musd": 280.0,
-   "stage": "Series C",
-   "company": null
-  },
-  "score": 8,
-  "angles": [
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-20T12:49+00:00"
  }
 ]
