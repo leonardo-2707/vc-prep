@@ -1,5 +1,133 @@
 [
  {
+  "id": "90f17dd7d29d",
+  "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+  "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+  "source": "Crunchbase News",
+  "source_id": "crunchbase",
+  "recommended": false,
+  "date": "2026-12-28T12:00+00:00",
+  "excerpt": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup…",
+  "tags": [],
+  "topics": [
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "exit"
+  ],
+  "round": null,
+  "score": 7,
+  "angles": [
+   "Che tipo di investitore deve essere un VC per vincere i deal migliori?",
+   "Chi guadagna da questa exit e cosa insegna sulle strade di uscita per le startup europee?"
+  ],
+  "first_seen": "2026-12-28T12:59+00:00"
+ },
+ {
+  "id": "f405014d61da",
+  "url": "https://www.eu-startups.com/2026/12/opinion-customers-who-love-you-arent-proof-of-product-market-fit/",
+  "title": "OPINION: Customers who love you aren’t proof of product-market fit",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-12-28T10:00+00:00",
+  "excerpt": "PhonePe’s founders thought they knew who would use their app: Flipkart’s shoppers. They were wrong. What took off was people sending money to one another. A validated problem, enthusiastic interest or even a pilot is not product-market fit. In FinTech, it is…",
+  "tags": [
+   "fintech"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 2,
+  "angles": [],
+  "first_seen": "2026-12-28T12:59+00:00"
+ },
+ {
+  "id": "953008beee45",
+  "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
+  "title": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-12-28T08:35+00:00",
+  "excerpt": "Crowdster.eu, a Malmö-based crowdlending platform that finances real estate developments, has raised €1.68 million (SEK 19 million) in pre-Seed funding. In a statement, the company did not name the investors but confirmed that Danish entrepreneur Thomas Rolin…",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€1.7M",
+   "musd": 1.85,
+   "stage": "Pre-seed",
+   "company": "Malmö-based Crowdster"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-28T12:59+00:00"
+ },
+ {
+  "id": "ba691c54ba12",
+  "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+  "title": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-12-28T07:35+00:00",
+  "excerpt": "SomebodyMakeIt, an Oslo-based AI-powered platform that connects brands with producers and sales partners, has raised €570K (over NOK 6 million) in total funding. According to the company, the funding came from Innovation Norway and investors in Norway…",
+  "tags": [
+   "ai",
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€0.6M",
+   "musd": 0.63,
+   "stage": null,
+   "company": "Oslo-based SomebodyMakeIt"
+  },
+  "score": 8,
+  "angles": [
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2026-12-28T12:59+00:00"
+ },
+ {
+  "id": "ee7dbe586347",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-27T19:32+00:00",
+  "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2026-12-28T12:59+00:00"
+ },
+ {
   "id": "9511fc155b2f",
   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
   "title": "A look back at the European unicorns of 2026",
@@ -15201,121 +15329,5 @@
    "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
   ],
   "first_seen": "2026-11-20T12:49+00:00"
- },
- {
-  "id": "55dde3921be9",
-  "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-  "title": "India’s Humyn Labs raises $47M to feed U.S. robotics companies the data they need",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-18T11:30+00:00",
-  "excerpt": "Founded in February, Humyn Labs competes with startups including Mecka AI and XDOF, with about 90% of its revenue coming from the U.S.",
-  "tags": [
-   "ai",
-   "deep-tech",
-   "usa"
-  ],
-  "topics": [
-   "physical-ai"
-  ],
-  "watch": [],
-  "kinds": [
-   "round"
-  ],
-  "round": {
-   "amount": "$47M",
-   "musd": 47.0,
-   "stage": null,
-   "company": "Humyn Labs"
-  },
-  "score": 10,
-  "angles": [
-   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?",
-   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
-  ],
-  "first_seen": "2026-11-18T12:59+00:00"
- },
- {
-  "id": "506d68a29783",
-  "url": "https://techcrunch.com/2026/11/18/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly/",
-  "title": "China dominates battery graphite, but this startup could break the monopoly",
-  "source": "TechCrunch",
-  "source_id": "techcrunch",
-  "recommended": true,
-  "date": "2026-11-18T11:00+00:00",
-  "excerpt": "Chinese companies maintain near total dominance of the graphite industry, but Molten Industries says its new factory in Oakland could spell the end of the monopoly.",
-  "tags": [
-   "climate"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
-  ],
-  "first_seen": "2026-11-18T12:59+00:00"
- },
- {
-  "id": "ee34c25b6f7a",
-  "url": "https://tech.eu/2026/11/18/from-wi-fi-challenger-to-nato-defence-technology-oledcomms-li-fi-revival/",
-  "title": "From Wi-Fi challenger to NATO defence technology: Oledcomm's Li-Fi revival",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-18T11:00+00:00",
-  "excerpt": "Li-Fi is hardly new. I first started writing about the technology more than a decade ago, when the idea of transmitting data through light rather than radio waves promised to transform wireless connec...",
-  "tags": [
-   "deep-tech"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-20T12:49+00:00"
- },
- {
-  "id": "bbc59bcda638",
-  "url": "https://tech.eu/2026/11/18/beyond-the-15-minute-delivery-race-glovos-next-chapter-in-quick-commerce/",
-  "title": "Beyond the 15-minute delivery race: Glovo's next chapter in quick commerce",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-18T11:00+00:00",
-  "excerpt": "The days of racing to deliver groceries in 15 minutes — I once clocked a 7-minute delivery from the non-defunct Gorillas here in Berlin — may be over, but quick commerce is constantly evolving. What b...",
-  "tags": [
-   "europa"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 4,
-  "angles": [],
-  "first_seen": "2026-11-20T12:49+00:00"
- },
- {
-  "id": "377b80d9e948",
-  "url": "https://sifted.eu/articles/what-to-do-after-losing-your-dream-job/",
-  "title": "How to bounce back from losing your dream job",
-  "source": "Sifted",
-  "source_id": "sifted",
-  "recommended": true,
-  "date": "2026-11-18T10:40+00:00",
-  "excerpt": "",
-  "tags": [],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 3,
-  "angles": [],
-  "first_seen": "2026-11-18T12:59+00:00"
  }
 ]
