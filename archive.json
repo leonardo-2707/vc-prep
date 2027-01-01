@@ -1,5 +1,132 @@
 [
  {
+  "id": "41d836294ae9",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-31T18:30+00:00",
+  "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "ai-race"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Chi vince la corsa ai modelli, e dove può creare valore un VC early-stage europeo?"
+  ],
+  "first_seen": "2027-01-01T12:44+00:00"
+ },
+ {
+  "id": "8290fb73311c",
+  "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+  "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-31T16:10+00:00",
+  "excerpt": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+  "tags": [
+   "ai",
+   "deep-tech"
+  ],
+  "topics": [
+   "climate-capex"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
+  ],
+  "first_seen": "2027-01-01T12:44+00:00"
+ },
+ {
+  "id": "db7e616f4e43",
+  "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+  "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2026-12-31T16:00+00:00",
+  "excerpt": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+  "tags": [
+   "ai"
+  ],
+  "topics": [
+   "europa-usa"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
+  ],
+  "first_seen": "2027-01-01T12:44+00:00"
+ },
+ {
+  "id": "436e2fd988ee",
+  "url": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31/",
+  "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-12-31T15:56+00:00",
+  "excerpt": "This article is visible for CLUB members only. If you are already a member but don’t see the content of this article, please login here. If you’re not a CLUB member yet, but you’d like to read members-only content like this one, have unrestricted access to…",
+  "tags": [
+   "europa"
+  ],
+  "topics": [],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 4,
+  "angles": [],
+  "first_seen": "2027-01-01T12:44+00:00"
+ },
+ {
+  "id": "95dca68385ab",
+  "url": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
+  "title": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
+  "source": "EU-Startups",
+  "source_id": "eustartups",
+  "recommended": false,
+  "date": "2026-12-31T14:52+00:00",
+  "excerpt": "London-based CleanTech startup Arenko, which develops software to optimise battery energy storage and renewable energy assets, has raised approximately €3.8 million (£3.24 million) through a new share issuance, according to filings reviewed by EU-Startups…",
+  "tags": [
+   "climate",
+   "europa"
+  ],
+  "topics": [
+   "climate-capex",
+   "vc-vs-pe"
+  ],
+  "watch": [],
+  "kinds": [
+   "round"
+  ],
+  "round": {
+   "amount": "€3.8M",
+   "musd": 4.18,
+   "stage": null,
+   "company": "Arenko"
+  },
+  "score": 12,
+  "angles": [
+   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?",
+   "Faresti questo investimento? Chiediti chi è il team, quanto è grande il mercato e se l'azienda può restituire un fondo."
+  ],
+  "first_seen": "2027-01-01T12:44+00:00"
+ },
+ {
   "id": "d11a0a4a5b6c",
   "url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
   "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
@@ -15231,116 +15358,5 @@
    "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
   ],
   "first_seen": "2026-11-20T12:49+00:00"
- },
- {
-  "id": "28d8b329c166",
-  "url": "https://tech.eu/2026/11/19/eu-inc-calls-on-von-der-leyen-to-withdraw-and-re-table-eu-inc-proposal/",
-  "title": "EU–INC calls on von der Leyen to withdraw and re-table EU Inc proposal",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-19T13:00+00:00",
-  "excerpt": "EU–INC and Startups for Europe are calling on European Commission President Ursula von der Leyen to withdraw and re-table the original EU Inc proposal, warning that compromises made by EU Member State...",
-  "tags": [
-   "europa",
-   "policy"
-  ],
-  "topics": [
-   "regime-28"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 6,
-  "angles": [
-   "Il 28° regime può davvero ridurre il divario con gli USA?"
-  ],
-  "first_seen": "2026-11-20T12:49+00:00"
- },
- {
-  "id": "b2c65f5e53fb",
-  "url": "https://tech.eu/2026/11/19/100b-in-company-value-one-shared-ambition-european-tech-leaders-demand-political-reform-at-slush/",
-  "title": "€100B in company value, one shared ambition: European tech leaders demand political reform at Slush",
-  "source": "Tech.eu",
-  "source_id": "techeu",
-  "recommended": false,
-  "date": "2026-11-19T12:35+00:00",
-  "excerpt": "More than 35 European tech founders and business leaders issued a joint declaration at Slush 2026, calling for three fundamental shifts in European technology policy to strengthen the continent's glob...",
-  "tags": [
-   "europa",
-   "policy"
-  ],
-  "topics": [
-   "europa-usa"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 6,
-  "angles": [
-   "Perché l'Europa produce meno exit grandi, e cosa servirebbe per cambiare?"
-  ],
-  "first_seen": "2026-11-20T12:49+00:00"
- },
- {
-  "id": "24982ecbee26",
-  "url": "https://news.crunchbase.com/startups/blue-economy-technology-defense-energy-onetti-mind-the-bridge/",
-  "title": "The Blue Economy: The World’s Quietest Economic Engine And Its Smartest Cities",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-19T12:00+00:00",
-  "excerpt": "The $2.6 trillion blue economy is creating startup opportunities in maritime automation, clean energy and logistics, with blue tech funding nearing $10 billion through Q3 2026, driven largely by major defense deals. Alberto Onetti, chairman of Mind the…",
-  "tags": [
-   "deep-tech",
-   "climate"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-19T12:58+00:00"
- },
- {
-  "id": "b7f5ebcf6405",
-  "url": "https://news.crunchbase.com/venture/data-recruiting-job-hunting-hr-ai-startups-mercor/",
-  "title": "What’s Next For Recruiting, Job Hunting And HR? More AI, Of Course",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-19T12:00+00:00",
-  "excerpt": "So far this year, venture backers have poured close to $4 billion into an assortment of global companies focused on recruiting, finding jobs and streamlining processes associated with HR and payroll management, Crunchbase data shows. Not surprisingly, the…",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-19T12:58+00:00"
- },
- {
-  "id": "7be424cb034e",
-  "url": "https://news.crunchbase.com/saas/public-market-value-regulations-ai-anton-oxx/",
-  "title": "Public Markets Are Frequently Wrong. The SaaSpocalypse Shows Us Why",
-  "source": "Crunchbase News",
-  "source_id": "crunchbase",
-  "recommended": false,
-  "date": "2026-11-19T12:00+00:00",
-  "excerpt": "The “SaaSpocalypse” selloff and uneven recovery exposed public markets’ difficulty distinguishing software companies that benefit from AI from those it threatens, particularly as deeply embedded platforms retain competitive advantages. In this guest essay…",
-  "tags": [
-   "ai"
-  ],
-  "topics": [],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 2,
-  "angles": [],
-  "first_seen": "2026-11-19T12:58+00:00"
  }
 ]
