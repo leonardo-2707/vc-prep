@@ -1,5 +1,29 @@
 [
  {
+  "id": "6e41c9fcf626",
+  "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+  "title": "SPACs are back, and robot makers are lining up to use them",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "recommended": true,
+  "date": "2027-01-01T17:00+00:00",
+  "excerpt": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+  "tags": [
+   "deep-tech"
+  ],
+  "topics": [
+   "physical-ai"
+  ],
+  "watch": [],
+  "kinds": [],
+  "round": null,
+  "score": 5,
+  "angles": [
+   "L'Europa può vincere nella physical AI, dove contano industria e dati più del software?"
+  ],
+  "first_seen": "2027-01-02T11:24+00:00"
+ },
+ {
   "id": "41d836294ae9",
   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -15331,31 +15355,6 @@
   "score": 7,
   "angles": [
    "Il 28° regime può davvero ridurre il divario con gli USA?"
-  ],
-  "first_seen": "2026-11-20T12:49+00:00"
- },
- {
-  "id": "2cfc4ca200da",
-  "url": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-  "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-  "source": "MIT Technology Review",
-  "source_id": "mittr",
-  "recommended": true,
-  "date": "2026-11-19T13:10+00:00",
-  "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A human liver has been kept alive outside the body for a record seven weeks Researchers in Australia claim they’ve kept a…",
-  "tags": [
-   "ai",
-   "climate"
-  ],
-  "topics": [
-   "climate-capex"
-  ],
-  "watch": [],
-  "kinds": [],
-  "round": null,
-  "score": 5,
-  "angles": [
-   "Come trattiene l'Europa le aziende deep tech che hanno bisogno di round enormi?"
   ],
   "first_seen": "2026-11-20T12:49+00:00"
  }
